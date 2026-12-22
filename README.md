@@ -28,6 +28,12 @@ My portfolio as a little game: every project below is also a cartridge in a cart
 
 ## ⭐ Featured
 
+### 🧭 [Trim](https://github.com/Cafu1107/trim-browser) · [website](https://cafu1107.github.io/trim-browser/) · [download](https://github.com/Cafu1107/trim-browser/releases/latest)
+My own desktop browser, built on Chromium: built-in ad blocking, sleeping tabs, vertical tabs, split view, reader mode and Chrome extensions, and Netflix and Spotify play too. Moving over from Chrome, Edge or Brave takes one page.
+`JavaScript` `Electron` `Chromium`
+
+<a href="https://github.com/Cafu1107/trim-browser"><img src="https://raw.githubusercontent.com/Cafu1107/trim-browser/main/docs/img/hero.webp" width="100%" alt="Trim"></a>
+
 ### 🙂 [Mimik](https://github.com/Cafu1107/mimik) · [download](https://github.com/Cafu1107/mimik/releases/latest)
 Use your computer with your face, for people who cannot use their hands. Move the pointer with your eyes or head and click with facial expressions (smile, raise eyebrows, wink and more), using only an ordinary webcam. The AI runs on the device, so the video never leaves it. Built for a hackathon, Turkish and English.
 `TypeScript` `React` `Rust` `Tauri 2` `MediaPipe`
@@ -113,6 +119,7 @@ Portfolyom küçük bir oyun: aşağıdaki her proje, çizgi film tarzı bir ağ
 
 ### ⭐ Öne çıkanlar
 
+- 🧭 **[Trim](https://github.com/Cafu1107/trim-browser)** · [web sitesi](https://cafu1107.github.io/trim-browser/) · [indir](https://github.com/Cafu1107/trim-browser/releases/latest): Kendi masaüstü tarayıcım, Chromium tabanlı: yerleşik reklam engelleme, uyuyan sekmeler, dikey sekmeler, bölünmüş görünüm, okuma modu ve Chrome eklentileri var; Netflix ve Spotify da oynar. Chrome, Edge ya da Brave'den taşınmak tek sayfa.
 - 🙂 **[Mimik](https://github.com/Cafu1107/mimik)** · [indir](https://github.com/Cafu1107/mimik/releases/latest): Bilgisayarını yüzünle kullan; elini kullanamayan insanlar için. İmleci gözlerinle ya da başınla yönet, mimiklerinle (gülümseme, kaş kaldırma, göz kırpma ve daha fazlası) tıkla; sadece sıradan bir webcam yeterli. Yapay zekâ cihazda çalışır, görüntü bilgisayardan çıkmaz. Bir hackathon için geliştirildi; Türkçe ve İngilizce.
 - 🏀 **[Pota](https://github.com/Cafu1107/pota)** · [canlı demo](https://cafu1107.github.io/pota/): Basketbol Süper Ligi ve EuroLeague'den NBA'e 18 ligin canlı skorları ve istatistikleri: box score, maç akışı, şut haritası, geçmiş maçlar, resmî YouTube kanallarından maç özetleri, denetimli yorumlar, puan durumu ve haberler; Türkçe ve İngilizce. Reklam ve bahis oranı yok, uygulama olarak yüklenebilir.
 - 🎥 **[Kadraj](https://github.com/Cafu1107/kadraj)** · [web sitesi](https://cafu1107.github.io/kadraj/) · [indir](https://github.com/Cafu1107/kadraj/releases/latest): Telefonunu bilgisayarının kamerası yapar; yapay zekâ ile arka plan bulanıklaştırma ve değiştirme, filtreler, çerçeveler ve isim etiketiyle. Telefona uygulama kurmak yok: QR kodu okut, Zoom, Teams, Discord ve Meet'te kamera olarak görünsün.
