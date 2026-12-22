@@ -132,7 +132,11 @@ Turn your phone into a Windows webcam with AI background blur and replacement, f
 <b>🏫 <a href="https://github.com/Cafu1107/itumtal">İTÜ MTAL</a></b> · <a href="https://cafu1107.github.io/itumtal/">website</a><br>
 <sub>My school's website, in real use: an introduction for middle-school students, visit booking with a confirmation step, and a panel for the guidance office with a yearly Excel export.</sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/cizgi-izleyen"><img src="img/cizgi-izleyen.webp" width="100%" alt="Line follower"></a><br>
+<b>🤖 <a href="https://github.com/Cafu1107/cizgi-izleyen">Line follower</a></b> · <a href="https://cafu1107.github.io/cizgi-izleyen/">website</a><br>
+<sub>Our school team's line-following robot: Arduino UNO, an L298N driver and 4 IR sensors. Its page has an exploded 3D model, a track simulator that runs the same rules as the code and a code generator.</sub>
+</td>
 </tr>
 </table>
 
@@ -186,6 +190,7 @@ Portfolyom küçük bir oyun: aşağıdaki her proje, çizgi film tarzı bir ağ
 ### 🏫 Okul ve donanım
 
 - 🏫 **[İTÜ MTAL](https://github.com/Cafu1107/itumtal)** · [web sitesi](https://cafu1107.github.io/itumtal/): Okulumun gerçekten kullanılan sitesi: ortaokullular için tanıtım, teyitli ziyaret başvurusu ve rehberlik servisi için yıllık Excel çıktısı veren yönetim paneli.
+- 🤖 **[Çizgi izleyen robot](https://github.com/Cafu1107/cizgi-izleyen)** · [web sitesi](https://cafu1107.github.io/cizgi-izleyen/): Okul takımımızın çizgi izleyen robotu: Arduino UNO, L298N sürücü ve 4 kızılötesi sensör. Sayfasında patlatılmış 3D model, kodla aynı kuralları çalıştıran pist simülasyonu ve kod üretici var.
 
 ### 🧰 Küçük araçlar
 - [Wifi](https://github.com/Cafu1107/Wifi) bilgisayarında kayıtlı Wi-Fi şifrelerini gösterir.
