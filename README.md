@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Cafu 👋</h1>
 
 <p align="center">
-  I build small, focused, open-source tools that replace bloated software: for webcams, gaming mice, hands-free computer control, Windows reinstalls and electronics workbenches.
+  I build small, focused, open-source tools that replace bloated software: a browser, a phone-as-webcam app, hands-free computer control, apps for smart glasses, and a few things for my school.
 </p>
 
 <p align="center"><a href="#-türkçe">🇹🇷 Türkçe aşağıda</a></p>
@@ -20,6 +20,8 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Arduino%20%2F%20ESP32-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino / ESP32">
 </p>
+
+<p align="center">🔨 <b>Now:</b> building apps for Meta Ray-Ban Display glasses: live basketball scores and tie-knot lessons.</p>
 
 ---
 
@@ -175,7 +177,9 @@ Turn your phone into a Windows webcam with AI background blur and replacement, f
 
 ## 🇹🇷 Türkçe
 
-Merhaba, ben Cafu! Webcam, mouse, elsiz bilgisayar kontrolü, format ve elektronik atölyesi için; şişkin, sürekli arka planda çalışan programların yerini alan sade ve açık kaynak araçlar geliştiriyorum.
+Merhaba, ben Cafu! Şişkin programların yerini alan sade ve açık kaynak araçlar geliştiriyorum: bir tarayıcı, telefonu webcam yapan bir uygulama, elsiz bilgisayar kontrolü, akıllı gözlük uygulamaları ve okulum için birkaç şey.
+
+🔨 **Şu an:** Meta Ray-Ban Display gözlükler için uygulamalar yapıyorum: canlı basketbol skorları ve kravat düğümü dersleri.
 
 ### 🎮 Cafu'nun Odası
 
