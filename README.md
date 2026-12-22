@@ -56,6 +56,19 @@ Turn your phone into a Windows webcam with AI background blur and replacement, f
 
 ## 🚀 More projects
 
+### 🕶️ On smart glasses
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/pota-live"><img src="img/pota-live.webp" width="100%" alt="Pota Live"></a><br>
+<b>🕶️ <a href="https://github.com/Cafu1107/pota-live">Pota Live</a></b> · <a href="https://cafu1107.github.io/pota-live/">website</a><br>
+<sub>Live NBA, EuroLeague and EuroCup scores on Meta Ray-Ban Display glasses. Pick the leagues you follow by voice.</sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
 ### 🌐 In the browser
 
 <table>
@@ -123,6 +136,10 @@ Portfolyom küçük bir oyun: aşağıdaki her proje, çizgi film tarzı bir ağ
 - 🙂 **[Mimik](https://github.com/Cafu1107/mimik)** · [indir](https://github.com/Cafu1107/mimik/releases/latest): Bilgisayarını yüzünle kullan; elini kullanamayan insanlar için. İmleci gözlerinle ya da başınla yönet, mimiklerinle (gülümseme, kaş kaldırma, göz kırpma ve daha fazlası) tıkla; sadece sıradan bir webcam yeterli. Yapay zekâ cihazda çalışır, görüntü bilgisayardan çıkmaz. Bir hackathon için geliştirildi; Türkçe ve İngilizce.
 - 🏀 **[Pota](https://github.com/Cafu1107/pota)** · [canlı demo](https://cafu1107.github.io/pota/): Basketbol Süper Ligi ve EuroLeague'den NBA'e 18 ligin canlı skorları ve istatistikleri: box score, maç akışı, şut haritası, geçmiş maçlar, resmî YouTube kanallarından maç özetleri, denetimli yorumlar, puan durumu ve haberler; Türkçe ve İngilizce. Reklam ve bahis oranı yok, uygulama olarak yüklenebilir.
 - 🎥 **[Kadraj](https://github.com/Cafu1107/kadraj)** · [web sitesi](https://cafu1107.github.io/kadraj/) · [indir](https://github.com/Cafu1107/kadraj/releases/latest): Telefonunu bilgisayarının kamerası yapar; yapay zekâ ile arka plan bulanıklaştırma ve değiştirme, filtreler, çerçeveler ve isim etiketiyle. Telefona uygulama kurmak yok: QR kodu okut, Zoom, Teams, Discord ve Meet'te kamera olarak görünsün.
+
+### 🕶️ Akıllı gözlükte
+
+- 🕶️ **[Pota Live](https://github.com/Cafu1107/pota-live)** · [web sitesi](https://cafu1107.github.io/pota-live/): Meta Ray-Ban Display gözlükte canlı NBA, EuroLeague ve EuroCup skorları. Takip ettiğin ligleri sesle seçebilirsin.
 
 ### 🌐 Tarayıcıda
 
