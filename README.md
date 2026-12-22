@@ -65,7 +65,11 @@ Turn your phone into a Windows webcam with AI background blur and replacement, f
 <b>🕶️ <a href="https://github.com/Cafu1107/pota-live">Pota Live</a></b> · <a href="https://cafu1107.github.io/pota-live/">website</a><br>
 <sub>Live NBA, EuroLeague and EuroCup scores on Meta Ray-Ban Display glasses. Pick the leagues you follow by voice.</sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/knot"><img src="img/knot.webp" width="100%" alt="Knot"></a><br>
+<b>👔 <a href="https://github.com/Cafu1107/knot">Knot</a></b> · <a href="https://cafu1107.github.io/knot/">website</a><br>
+<sub>Tie a tie or a rope knot, step by step in 3D on Meta Ray-Ban Display glasses. Hands-free: move through the steps by voice or with a pinch.</sub>
+</td>
 </tr>
 </table>
 
@@ -140,6 +144,7 @@ Portfolyom küçük bir oyun: aşağıdaki her proje, çizgi film tarzı bir ağ
 ### 🕶️ Akıllı gözlükte
 
 - 🕶️ **[Pota Live](https://github.com/Cafu1107/pota-live)** · [web sitesi](https://cafu1107.github.io/pota-live/): Meta Ray-Ban Display gözlükte canlı NBA, EuroLeague ve EuroCup skorları. Takip ettiğin ligleri sesle seçebilirsin.
+- 👔 **[Knot](https://github.com/Cafu1107/knot)** · [web sitesi](https://cafu1107.github.io/knot/): Kravat ve ip düğümlerini Meta Ray-Ban Display gözlükte 3D olarak adım adım öğretir. Eller serbest: adımlar sesle ya da parmak hareketiyle ilerler.
 
 ### 🌐 Tarayıcıda
 
