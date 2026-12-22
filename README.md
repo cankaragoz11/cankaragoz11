@@ -95,10 +95,18 @@ Turn your phone into a Windows webcam with AI background blur and replacement, f
 <sub>Turns messy prompts into clear ones. It shows word by word what changed and why, and asks about missing details instead of guessing. Runs with your own Gemini key, no server.</sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/skorboard"><img src="https://raw.githubusercontent.com/Cafu1107/skorboard/main/assets/banner.png" width="100%" alt="Skorboard"></a><br>
+<b>⏱️ <a href="https://github.com/Cafu1107/skorboard">Skorboard</a></b> · <a href="https://cafu1107.github.io/skorboard/">live demo</a><br>
+<sub>Run a basketball game from your phone: game clock, shot clock, fouls, timeouts, player stats and a 3D animation for threes. One HTML file, nothing to install.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/Cafu1107/komponent-depo"><img src="https://raw.githubusercontent.com/Cafu1107/komponent-depo/main/docs/social-preview.png" width="100%" alt="Komponent Depo"></a><br>
 <b>🔧 <a href="https://github.com/Cafu1107/komponent-depo">Komponent Depo</a></b> · <a href="https://cafu1107.github.io/komponent-depo/">live demo</a><br>
 <sub>Inventory app for electronic parts, with automatic photo search, a photo editor, a shopping list and stock history. English, Turkish and German in a single HTML file with zero dependencies.</sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -155,6 +163,7 @@ Portfolyom küçük bir oyun: aşağıdaki her proje, çizgi film tarzı bir ağ
 - 🖱️ **[OpenGlide](https://github.com/Cafu1107/openglide)** · [canlı demo](https://cafu1107.github.io/openglide/): Oyun fareleri için tarayıcıdan çalışan, açık kaynak kontrol paneli. 40'tan fazla markada DPI, polling rate, sensör, tuş ve RGB ayarlarını WebHID ile doğrudan fareye yazar. Üretici programı, hesap veya veri toplama yok.
 - ☀️ **[Sunseat](https://github.com/Cafu1107/sunseat)** · [canlı demo](https://cafu1107.github.io/sunseat/): Güneş arabada hangi koltuğa vuracak? Rotanı, çıkış saatini ve arabanı seç; her koltuğa dakika dakika ne kadar güneş geldiğini, en iyi çıkış saatini ve hangi yöne park etmen gerektiğini gör.
 - ✂️ **[Promtsal](https://github.com/Cafu1107/promtsal)** · [canlı demo](https://cafu1107.github.io/promtsal/): Dağınık promptları netleştirir. Neyi neden değiştirdiğini kelime kelime gösterir, eksik bilgiyi tahmin etmek yerine sorar. Kendi Gemini anahtarınla çalışır, sunucu yok.
+- ⏱️ **[Skorboard](https://github.com/Cafu1107/skorboard)** · [canlı demo](https://cafu1107.github.io/skorboard/): Basketbol maçını telefondan yönet: oyun saati, şut saati, fauller, molalar, oyuncu istatistikleri ve üçlüklerde 3D animasyon. Tek HTML dosyası, kurulum yok.
 - 🔧 **[Komponent Depo](https://github.com/Cafu1107/komponent-depo)** · [canlı demo](https://cafu1107.github.io/komponent-depo/): Elektronik parçalar için stok uygulaması: otomatik fotoğraf arama, fotoğraf düzenleyici, alışveriş listesi ve stok geçmişi. Türkçe, İngilizce ve Almanca; bağımlılığı olmayan tek bir HTML dosyası.
 
 ### 🖥️ Windows için
