@@ -140,6 +140,19 @@ Turn your phone into a Windows webcam with AI background blur and replacement, f
 </tr>
 </table>
 
+### 🧪 Hackathons
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/potpilot"><img src="img/potpilot.webp" width="100%" alt="PotPilot"></a><br>
+<b>🤝 <a href="https://github.com/Cafu1107/potpilot">PotPilot</a></b> · <a href="https://potpilot-iota.vercel.app/">live demo</a><br>
+<sub>A group wallet whose AI agent cannot break the group's rules: the limits live in a smart contract the agent cannot get around. Built for the QDay Aevum hackathon, runs on testnet.</sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
 ### 🧰 Small utilities
 - [Wifi](https://github.com/Cafu1107/Wifi): lists the Wi-Fi passwords saved on your Windows PC.
 - [DeleteSpace](https://github.com/Cafu1107/DeleteSpace): removes all spaces from a text file.
@@ -191,6 +204,10 @@ Portfolyom küçük bir oyun: aşağıdaki her proje, çizgi film tarzı bir ağ
 
 - 🏫 **[İTÜ MTAL](https://github.com/Cafu1107/itumtal)** · [web sitesi](https://cafu1107.github.io/itumtal/): Okulumun gerçekten kullanılan sitesi: ortaokullular için tanıtım, teyitli ziyaret başvurusu ve rehberlik servisi için yıllık Excel çıktısı veren yönetim paneli.
 - 🤖 **[Çizgi izleyen robot](https://github.com/Cafu1107/cizgi-izleyen)** · [web sitesi](https://cafu1107.github.io/cizgi-izleyen/): Okul takımımızın çizgi izleyen robotu: Arduino UNO, L298N sürücü ve 4 kızılötesi sensör. Sayfasında patlatılmış 3D model, kodla aynı kuralları çalıştıran pist simülasyonu ve kod üretici var.
+
+### 🧪 Hackathonlar
+
+- 🤝 **[PotPilot](https://github.com/Cafu1107/potpilot)** · [canlı demo](https://potpilot-iota.vercel.app/): Yapay zekâ ajanının grubun kurallarını çiğneyemediği ortak cüzdan: sınırlar, ajanın aşamayacağı bir akıllı sözleşmede. QDay Aevum hackathonu için yapıldı, test ağında çalışır.
 
 ### 🧰 Küçük araçlar
 - [Wifi](https://github.com/Cafu1107/Wifi) bilgisayarında kayıtlı Wi-Fi şifrelerini gösterir.
