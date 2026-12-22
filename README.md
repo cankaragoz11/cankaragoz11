@@ -90,11 +90,15 @@ Turn your phone into a Windows webcam with AI background blur and replacement, f
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/promtsal"><img src="https://raw.githubusercontent.com/Cafu1107/promtsal/main/docs/social-preview.png" width="100%" alt="Promtsal"></a><br>
+<b>✂️ <a href="https://github.com/Cafu1107/promtsal">Promtsal</a></b> · <a href="https://cafu1107.github.io/promtsal/">live demo</a><br>
+<sub>Turns messy prompts into clear ones. It shows word by word what changed and why, and asks about missing details instead of guessing. Runs with your own Gemini key, no server.</sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/Cafu1107/komponent-depo"><img src="https://raw.githubusercontent.com/Cafu1107/komponent-depo/main/docs/social-preview.png" width="100%" alt="Komponent Depo"></a><br>
 <b>🔧 <a href="https://github.com/Cafu1107/komponent-depo">Komponent Depo</a></b> · <a href="https://cafu1107.github.io/komponent-depo/">live demo</a><br>
 <sub>Inventory app for electronic parts, with automatic photo search, a photo editor, a shopping list and stock history. English, Turkish and German in a single HTML file with zero dependencies.</sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -150,6 +154,7 @@ Portfolyom küçük bir oyun: aşağıdaki her proje, çizgi film tarzı bir ağ
 
 - 🖱️ **[OpenGlide](https://github.com/Cafu1107/openglide)** · [canlı demo](https://cafu1107.github.io/openglide/): Oyun fareleri için tarayıcıdan çalışan, açık kaynak kontrol paneli. 40'tan fazla markada DPI, polling rate, sensör, tuş ve RGB ayarlarını WebHID ile doğrudan fareye yazar. Üretici programı, hesap veya veri toplama yok.
 - ☀️ **[Sunseat](https://github.com/Cafu1107/sunseat)** · [canlı demo](https://cafu1107.github.io/sunseat/): Güneş arabada hangi koltuğa vuracak? Rotanı, çıkış saatini ve arabanı seç; her koltuğa dakika dakika ne kadar güneş geldiğini, en iyi çıkış saatini ve hangi yöne park etmen gerektiğini gör.
+- ✂️ **[Promtsal](https://github.com/Cafu1107/promtsal)** · [canlı demo](https://cafu1107.github.io/promtsal/): Dağınık promptları netleştirir. Neyi neden değiştirdiğini kelime kelime gösterir, eksik bilgiyi tahmin etmek yerine sorar. Kendi Gemini anahtarınla çalışır, sunucu yok.
 - 🔧 **[Komponent Depo](https://github.com/Cafu1107/komponent-depo)** · [canlı demo](https://cafu1107.github.io/komponent-depo/): Elektronik parçalar için stok uygulaması: otomatik fotoğraf arama, fotoğraf düzenleyici, alışveriş listesi ve stok geçmişi. Türkçe, İngilizce ve Almanca; bağımlılığı olmayan tek bir HTML dosyası.
 
 ### 🖥️ Windows için
