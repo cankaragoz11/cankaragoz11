@@ -9,9 +9,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron">
+  <img src="https://img.shields.io/badge/Rust%20%2F%20Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Rust / Tauri">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/WPF-.NET%208-512BD4?style=flat-square" alt="WPF">
+  <img src="https://img.shields.io/badge/WPF-.NET-512BD4?style=flat-square" alt="WPF">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
+  <img src="https://img.shields.io/badge/WebGL%20%2F%20three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="WebGL / three.js">
+  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Arduino%20%2F%20ESP32-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino / ESP32">
 </p>
