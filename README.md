@@ -126,7 +126,11 @@ Turn your phone into a Windows webcam with AI background blur and replacement, f
 <b>💾 <a href="https://github.com/Cafu1107/Rebornix">Rebornix</a></b> · <a href="https://github.com/Cafu1107/Rebornix/releases/latest">download</a><br>
 <sub>Back up everything before reinstalling Windows, then restore it in one click: drivers, Wi-Fi passwords (AES-256), apps via winget, game saves and Windows settings. A portable single .exe in English, Turkish and German.</sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/kopru"><img src="https://raw.githubusercontent.com/Cafu1107/kopru/main/docs/screenshots/ana-sayfa.png" width="100%" alt="Köprü"></a><br>
+<b>🌉 <a href="https://github.com/Cafu1107/kopru">Köprü</a></b> · <a href="https://github.com/Cafu1107/kopru/releases/latest">download</a><br>
+<sub>A bridge between your phone and PC. See and control your Android screen, move files, photos and the clipboard both ways, get notifications and use the phone camera. iPhones connect through the browser. Nothing to install on the phone.</sub>
+</td>
 </tr>
 </table>
 
@@ -208,6 +212,7 @@ Portfolyom küçük bir oyun: aşağıdaki her proje, çizgi film tarzı bir ağ
 ### 🖥️ Windows için
 
 - 💾 **[Rebornix](https://github.com/Cafu1107/Rebornix)** · [indir](https://github.com/Cafu1107/Rebornix/releases/latest): Format atmadan önce her şeyi yedekler, formattan sonra tek tıkla geri kurar: sürücüler, Wi-Fi şifreleri (AES-256), winget ile programlar, oyun kayıtları ve Windows ayarları. Kurulum gerektirmeyen tek bir .exe; İngilizce, Türkçe ve Almanca.
+- 🌉 **[Köprü](https://github.com/Cafu1107/kopru)** · [indir](https://github.com/Cafu1107/kopru/releases/latest): Telefonunla bilgisayarın arasında köprü. Android ekranını bilgisayarda gör ve kullan; dosya, fotoğraf ve panoyu iki yönde taşı, bildirimleri al, telefonun kamerasını aç. iPhone tarayıcıdan bağlanır. Telefona hiçbir şey kurulmaz.
 
 ### 🏫 Okul ve donanım
 
