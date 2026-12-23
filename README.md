@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://cafu1107.github.io"><img src="assets/header.svg" width="100%" alt="CAFU written in coloured code, next to Piko, a small handheld console that plugs in four project cartridges one by one"></a>
+<a href="https://cafu1107.github.io"><img src="https://raw.githubusercontent.com/Cafu1107/Cafu1107.github.io/main/docs/demo.gif" width="100%" alt="Cafu's Room: Piko the handheld console catches a project cartridge, plugs it in and opens its card"></a>
 
 I build small, focused, open-source tools that replace bloated software.
 
