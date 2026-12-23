@@ -55,7 +55,7 @@ Live basketball scores and stats for 18 leagues, from the Turkish Super League a
 
 ### 🎥 [Kadraj](https://github.com/Cafu1107/kadraj) · [website](https://cafu1107.github.io/kadraj/) · [download](https://github.com/Cafu1107/kadraj/releases/latest)
 Turn your phone into a Windows webcam with AI background blur and replacement, filters, frames and a name tag. No phone app: scan a QR code and it shows up as a camera in Zoom, Teams, Discord and Meet.
-`C#` `.NET 9` `WPF` `C++` `Media Foundation` `ONNX Runtime`
+`C#` `.NET 10` `WPF` `C++` `Media Foundation` `ONNX Runtime`
 
 <a href="https://github.com/Cafu1107/kadraj"><img src="https://raw.githubusercontent.com/Cafu1107/kadraj/main/docs/assets/banner.png" width="100%" alt="Kadraj"></a>
 
