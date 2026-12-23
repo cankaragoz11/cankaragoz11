@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.svg" width="100%" alt="A lighthouse by the sea at dusk, drawn with 0s and 1s">
+
 # Can Karagöz
 
 I build open-source desktop and web applications.<br>
