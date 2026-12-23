@@ -1,11 +1,16 @@
-<div align="center">
+# Can Karagöz
 
-<a href="https://cafu1107.github.io"><img src="assets/cafus-room.svg" width="100%" alt="Cafu's Room at night, drawn with 0s and 1s: Piko the little console plugs in the Trim, Köprü, Kadraj and Pota cartridges one by one"></a>
+I build open-source desktop and web applications, from the first idea to the published release.
 
-### Cafu
+### Selected projects
 
-small, open-source tools that replace bloated software
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **[Trim](https://github.com/Cafu1107/trim-browser)** | Lightweight desktop browser with built-in ad blocking, sleeping tabs and split view | JavaScript, Electron |
+| **[Köprü](https://github.com/Cafu1107/kopru)** | Connects a phone to a Windows PC: screen mirroring and control, files, notifications, camera | TypeScript, Rust |
+| **[Kadraj](https://github.com/Cafu1107/kadraj)** | Turns a phone into a webcam with AI background effects, for Zoom, Teams and Meet | C#, C++ |
+| **[Pota](https://github.com/Cafu1107/pota)** | Live basketball scores, standings and news as an installable web app | TypeScript, React |
 
-[Cafu's Room](https://cafu1107.github.io) · [Trim](https://github.com/Cafu1107/trim-browser) · [Köprü](https://github.com/Cafu1107/kopru) · [Kadraj](https://github.com/Cafu1107/kadraj) · [Pota](https://github.com/Cafu1107/pota)
+### Links
 
-</div>
+[Portfolio](https://cafu1107.github.io) · [All repositories](https://github.com/Cafu1107?tab=repositories)
