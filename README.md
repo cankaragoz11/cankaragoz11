@@ -1,16 +1,43 @@
+<div align="center">
+
 # Can Karagöz
 
-I build open-source desktop and web applications, from the first idea to the published release.
+I build open-source desktop and web applications.<br>
+**[Cafu's Room](https://cafu1107.github.io)** is my interactive portfolio: pick a cartridge to open a project.
+
+<a href="https://cafu1107.github.io"><img src="https://raw.githubusercontent.com/Cafu1107/Cafu1107.github.io/main/docs/demo.gif" width="100%" alt="Cafu's Room: Piko the handheld console catches a project cartridge, plugs it in and opens its card"></a>
+
+</div>
 
 ### Selected projects
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **[Trim](https://github.com/Cafu1107/trim-browser)** | Lightweight desktop browser with built-in ad blocking, sleeping tabs and split view | JavaScript, Electron |
-| **[Köprü](https://github.com/Cafu1107/kopru)** | Connects a phone to a Windows PC: screen mirroring and control, files, notifications, camera | TypeScript, Rust |
-| **[Kadraj](https://github.com/Cafu1107/kadraj)** | Turns a phone into a webcam with AI background effects, for Zoom, Teams and Meet | C#, C++ |
-| **[Pota](https://github.com/Cafu1107/pota)** | Live basketball scores, standings and news as an installable web app | TypeScript, React |
-
-### Links
-
-[Portfolio](https://cafu1107.github.io) · [All repositories](https://github.com/Cafu1107?tab=repositories)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/trim-browser"><img src="https://raw.githubusercontent.com/Cafu1107/trim-browser/main/docs/img/hero.webp" width="100%" alt="Trim"></a>
+<h3><a href="https://github.com/Cafu1107/trim-browser">Trim</a></h3>
+A lightweight desktop browser: built-in ad blocking, sleeping tabs, split view.<br>
+<a href="https://cafu1107.github.io/trim-browser/">Website</a> · <a href="https://github.com/Cafu1107/trim-browser/releases/latest">Download</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/kopru"><img src="https://raw.githubusercontent.com/Cafu1107/kopru/main/docs/screenshots/ana-sayfa.png" width="100%" alt="Köprü"></a>
+<h3><a href="https://github.com/Cafu1107/kopru">Köprü</a></h3>
+A bridge between your phone and PC: screen, files, notifications, camera.<br>
+<a href="https://github.com/Cafu1107/kopru/releases/latest">Download</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/kadraj"><img src="https://raw.githubusercontent.com/Cafu1107/kadraj/main/docs/assets/banner.png" width="100%" alt="Kadraj"></a>
+<h3><a href="https://github.com/Cafu1107/kadraj">Kadraj</a></h3>
+Turns your phone into a Windows webcam with AI background effects.<br>
+<a href="https://cafu1107.github.io/kadraj/">Website</a> · <a href="https://github.com/Cafu1107/kadraj/releases/latest">Download</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Cafu1107/pota"><img src="https://raw.githubusercontent.com/Cafu1107/pota/main/docs/assets/banner.png" width="100%" alt="Pota"></a>
+<h3><a href="https://github.com/Cafu1107/pota">Pota</a></h3>
+Live basketball scores and stats in one installable web app.<br>
+<a href="https://cafu1107.github.io/pota/">Live demo</a>
+</td>
+</tr>
+</table>
