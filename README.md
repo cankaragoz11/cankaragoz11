@@ -5,7 +5,8 @@
 # Can Karagöz
 
 I build open-source desktop and web applications.<br>
-**[Cafu's Room](https://cankaragoz11.github.io)** is my interactive portfolio: pick a cartridge to open a project.
+My website is **[cankaragoz.xyz](https://cankaragoz.xyz)**, and all my links are at **[cankaragoz.xyz/links](https://cankaragoz.xyz/links/)**.<br>
+**[Cafu's Room](https://cankaragoz11.github.io)** is my portfolio as a game: pick a cartridge to open a project.
 
 <a href="https://cankaragoz11.github.io"><img src="https://raw.githubusercontent.com/cankaragoz11/cankaragoz11.github.io/main/docs/demo.gif" width="100%" alt="Cafu's Room: Piko the handheld console catches a project cartridge, plugs it in and opens its card"></a>
 
